@@ -12,11 +12,10 @@ tsconfig.tsbuildinfo
 next-env.d.ts
 
 # Vercel local state & secrets
+.vercel
 .vercel/
 .env
-.env*.local
-.env.development
-.env.production
+.env*
 
 # Raw unoptimized source 3D archives (173 MB offline input; runtime GLBs live in public/models/)
 Cars/
