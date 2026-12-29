@@ -4,24 +4,24 @@ node_modules/
 .pnp.*
 
 # Next.js build & static export outputs
-.next/
-out/
-dist/
-build/
+/.next/
+/out/
+/dist/
+/build/
 tsconfig.tsbuildinfo
 next-env.d.ts
 
 # Vercel local state & secrets
-.vercel
-.vercel/
+/.vercel
+/.vercel/
 .env
 .env*
 
-# Raw unoptimized source 3D archives (173 MB offline input; runtime GLBs live in public/models/)
-Cars/
+# Raw unoptimized source 3D archives (173 MB offline input at repo root only; runtime GLBs live in public/models/ and car photos live in public/images/cars/)
+/Cars/
 
 # Local Playwright QA & visual regression PNG captures (23.8 MB)
-docs/screenshots/
+/docs/screenshots/
 
 # Logs, caches & temporary files
 *.log

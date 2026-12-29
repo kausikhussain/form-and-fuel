@@ -1,0 +1,250 @@
+{
+  "sf90": [
+    {
+      "role": "hero",
+      "src": "/images/cars/sf90/hero.jpg",
+      "thumb": "/images/cars/sf90/hero-thumb.jpg",
+      "originalFile": "File:Ferrari SF90 Stradale in B\u00f6blingen 02.jpg",
+      "artist": "Giftzwerg 88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Stradale_in_B%C3%B6blingen_02.jpg",
+      "origWidth": 5959,
+      "origHeight": 3941,
+      "bytesWide": 343721
+    },
+    {
+      "role": "alt1",
+      "src": "/images/cars/sf90/alt1.jpg",
+      "thumb": "/images/cars/sf90/alt1-thumb.jpg",
+      "originalFile": "File:Beelitz-Heilst\u00e4tten 20261018 Ferrari SF90 Stradale 04.jpg",
+      "artist": "NutzerAusBerlin",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beelitz-Heilst%C3%A4tten_20261018_Ferrari_SF90_Stradale_04.jpg",
+      "origWidth": 5712,
+      "origHeight": 4284,
+      "bytesWide": 665483
+    },
+    {
+      "role": "rear",
+      "src": "/images/cars/sf90/rear.jpg",
+      "thumb": "/images/cars/sf90/rear-thumb.jpg",
+      "originalFile": "File:Ferrari SF90, BAS 24, Brussels (P1170503-RR).jpg",
+      "artist": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90,_BAS_24,_Brussels_(P1170503-RR).jpg",
+      "origWidth": 3087,
+      "origHeight": 2315,
+      "bytesWide": 120175
+    }
+  ],
+  "911": [
+    {
+      "role": "hero",
+      "src": "/images/cars/911/hero.jpg",
+      "thumb": "/images/cars/911/hero-thumb.jpg",
+      "originalFile": "File:Porsche 911 Turbo S Cabriolet (992) Washington DC Metro Area, USA (1).jpg",
+      "artist": "OWS Photography",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_Cabriolet_(992)_Washington_DC_Metro_Area,_USA_(1).jpg",
+      "origWidth": 3333,
+      "origHeight": 2666,
+      "bytesWide": 361986
+    },
+    {
+      "role": "interior",
+      "src": "/images/cars/911/interior.jpg",
+      "thumb": "/images/cars/911/interior-thumb.jpg",
+      "originalFile": "File:2025 Porsche 992 Turbo S convertible Auto Zuerich 2025 DSC 3592.jpg",
+      "artist": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Turbo_S_convertible_Auto_Zuerich_2025_DSC_3592.jpg",
+      "origWidth": 5834,
+      "origHeight": 3900,
+      "bytesWide": 416982
+    }
+  ],
+  "revuelto": [
+    {
+      "role": "hero",
+      "src": "/images/cars/revuelto/hero.jpg",
+      "thumb": "/images/cars/revuelto/hero-thumb.jpg",
+      "originalFile": "File:Lamborghini Revuelto IMG 0562.jpg",
+      "artist": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_IMG_0562.jpg",
+      "origWidth": 5166,
+      "origHeight": 3439,
+      "bytesWide": 350184
+    },
+    {
+      "role": "alt1",
+      "src": "/images/cars/revuelto/alt1.jpg",
+      "thumb": "/images/cars/revuelto/alt1-thumb.jpg",
+      "originalFile": "File:Lamborghini Revuelto DSC 6985.jpg",
+      "artist": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985.jpg",
+      "origWidth": 4569,
+      "origHeight": 3054,
+      "bytesWide": 355503
+    },
+    {
+      "role": "rear",
+      "src": "/images/cars/revuelto/rear.jpg",
+      "thumb": "/images/cars/revuelto/rear-thumb.jpg",
+      "originalFile": "File:Rear view of Green Lamborghini Revuelto.jpg",
+      "artist": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_view_of_Green_Lamborghini_Revuelto.jpg",
+      "origWidth": 3500,
+      "origHeight": 2333,
+      "bytesWide": 374275
+    }
+  ],
+  "i8": [
+    {
+      "role": "hero",
+      "src": "/images/cars/i8/hero.jpg",
+      "thumb": "/images/cars/i8/hero-thumb.jpg",
+      "originalFile": "File:MotorExpo 2014 MMB 15 BMW i8.jpg",
+      "artist": "mattbuck (category)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MotorExpo_2014_MMB_15_BMW_i8.jpg",
+      "origWidth": 4720,
+      "origHeight": 2814,
+      "bytesWide": 234432
+    },
+    {
+      "role": "alt1",
+      "src": "/images/cars/i8/alt1.jpg",
+      "thumb": "/images/cars/i8/alt1-thumb.jpg",
+      "originalFile": "File:BMW i8 schr\u00e4g hinten links 17RM0778.jpg",
+      "artist": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_i8_schr%C3%A4g_hinten_links_17RM0778.jpg",
+      "origWidth": 5184,
+      "origHeight": 3394,
+      "bytesWide": 535352
+    },
+    {
+      "role": "rear",
+      "src": "/images/cars/i8/rear.jpg",
+      "thumb": "/images/cars/i8/rear-thumb.jpg",
+      "originalFile": "File:BMW i8 Heck 17RM0779.jpg",
+      "artist": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_i8_Heck_17RM0779.jpg",
+      "origWidth": 5184,
+      "origHeight": 3888,
+      "bytesWide": 411590
+    }
+  ],
+  "gt2": [
+    {
+      "role": "hero",
+      "src": "/images/cars/gt2/hero.jpg",
+      "thumb": "/images/cars/gt2/hero-thumb.jpg",
+      "originalFile": "File:Blue Maserati MC20 GT2 Stradale.jpg",
+      "artist": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Maserati_MC20_GT2_Stradale.jpg",
+      "origWidth": 5070,
+      "origHeight": 3159,
+      "bytesWide": 355789
+    },
+    {
+      "role": "alt1",
+      "src": "/images/cars/gt2/alt1.jpg",
+      "thumb": "/images/cars/gt2/alt1-thumb.jpg",
+      "originalFile": "File:Maserati MC20 GT2 Stradale 2025 4.jpg",
+      "artist": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_GT2_Stradale_2025_4.jpg",
+      "origWidth": 4682,
+      "origHeight": 3161,
+      "bytesWide": 388019
+    },
+    {
+      "role": "alt2",
+      "src": "/images/cars/gt2/alt2.jpg",
+      "thumb": "/images/cars/gt2/alt2-thumb.jpg",
+      "originalFile": "File:Maserati MC20 GT2 Stradale 2025 3.jpg",
+      "artist": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_GT2_Stradale_2025_3.jpg",
+      "origWidth": 4630,
+      "origHeight": 3309,
+      "bytesWide": 313144
+    }
+  ],
+  "chiron": [
+    {
+      "role": "hero",
+      "src": "/images/cars/chiron/hero.jpg",
+      "thumb": "/images/cars/chiron/hero-thumb.jpg",
+      "originalFile": "File:2021 Bugatti Chiron Pur Sport in Atlantic Blue, front left.jpg",
+      "artist": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Bugatti_Chiron_Pur_Sport_in_Atlantic_Blue,_front_left.jpg",
+      "origWidth": 5306,
+      "origHeight": 3344,
+      "bytesWide": 379894
+    },
+    {
+      "role": "rear",
+      "src": "/images/cars/chiron/rear.jpg",
+      "thumb": "/images/cars/chiron/rear-thumb.jpg",
+      "originalFile": "File:2021 Bugatti Chiron Pur Sport in Atlantic Blue, rear right.jpg",
+      "artist": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Bugatti_Chiron_Pur_Sport_in_Atlantic_Blue,_rear_right.jpg",
+      "origWidth": 5266,
+      "origHeight": 3281,
+      "bytesWide": 388089
+    },
+    {
+      "role": "alt1",
+      "src": "/images/cars/chiron/alt1.jpg",
+      "thumb": "/images/cars/chiron/alt1-thumb.jpg",
+      "originalFile": "File:2021 Bugatti Chiron Pur Sport SP24 Rear.jpg",
+      "artist": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Bugatti_Chiron_Pur_Sport_SP24_Rear.jpg",
+      "origWidth": 4766,
+      "origHeight": 2660,
+      "bytesWide": 405831
+    }
+  ],
+  "m2": [
+    {
+      "role": "hero",
+      "src": "/images/cars/m2/hero.jpg",
+      "thumb": "/images/cars/m2/hero-thumb.jpg",
+      "originalFile": "File:2017 BMW M2 Coup\u00e9 (F87) (51757363434).jpg",
+      "artist": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_BMW_M2_Coup%C3%A9_(F87)_(51757363434).jpg",
+      "origWidth": 2048,
+      "origHeight": 1448,
+      "bytesWide": 524458
+    }
+  ]
+}
