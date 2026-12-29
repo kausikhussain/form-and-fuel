@@ -17,11 +17,42 @@ next-env.d.ts
 .env
 .env*
 
-# Raw unoptimized source 3D archives (173 MB offline input at repo root only; runtime GLBs live in public/models/ and car photos live in public/images/cars/)
+# Raw unoptimized source archives (offline 3D input; runtime GLBs live in public/models/)
 /Cars/
 
-# Local Playwright QA & visual regression PNG captures (23.8 MB)
+# Local Playwright QA / benchmark captures & internal audit documentation (excluded from Git)
 /docs/screenshots/
+/docs/assets/
+/docs/reference/
+/docs/reports/
+/screenshots/
+/*_AUDIT.md
+/*_REPORT.md
+/*_SOURCES.md
+/*_MANIFEST.md
+/*_PLAN.md
+/ARCHITECTURE.md
+/ASSET_CREDITS.md
+/ASSET_LOADING_REPORT.md
+/CFD_METHODOLOGY.md
+/DECISIONS.md
+/MEDIA_LICENSES.md
+/OWNER_ACTIONS.md
+/PERFORMANCE.md
+/PERFORMANCE_BEFORE_AFTER.md
+/PRODUCTION_READINESS.md
+/how-we-made.md
+/prompts.md
+/pseudocode.md
+/public/models/README.md
+/public/models/manifest.json
+/public/models/optimization-report.json
+/scripts/blender-prepare-cars.py
+/scripts/inspect-cars.mjs
+/scripts/perf-deep-profile.mjs
+/scripts/perf-profile.mjs
+/scripts/render-cars-preview.mjs
+/scripts/verify-optimized-cars.mjs
 
 # Logs, caches & temporary files
 *.log

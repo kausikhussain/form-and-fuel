@@ -27,6 +27,6 @@ Bayline is an unofficial automotive digital experience concept created for portf
 
 ## 3. Stunt Photos, Films & Fallback Imagery
 
-- **Stunt Photography (14 / 14):** Wikimedia Commons CC BY / CC BY-SA creators (MrWalkr, user:AngMoKio, calflier001, Rowan Harrison, Isiwal, Dmcdrift1989, Lewis Collard, Toglenn, cole24_, RB30DE, Nicolas Serre, Chris Valle, Raimond Spekking) — full attributions in [MEDIA_LICENSES.md](MEDIA_LICENSES.md).
+- **Stunt Photography (14 / 14):** Wikimedia Commons CC BY / CC BY-SA creators (MrWalkr, user:AngMoKio, calflier001, Rowan Harrison, Isiwal, Dmcdrift1989, Lewis Collard, Toglenn, cole24_, RB30DE, Nicolas Serre, Chris Valle, Raimond Spekking) — full attributions in [docs/MEDIA_LICENSES.md](docs/MEDIA_LICENSES.md).
 - **Films (7 / 7):** Mixkit Stock Video Free License (IDs `72`, `50`, `4067`, `35540`, `50134`, `52427`, `35576`).
 - **Typography & Packages:** `Archivo` Variable (SIL Open Font License 1.1), `next@16.5.3`, `react@19.3.1`, `three@0.187.0`, `gsap@3.15.1`, `lenis@1.3.32`, `cannon-es@0.20.0`.
