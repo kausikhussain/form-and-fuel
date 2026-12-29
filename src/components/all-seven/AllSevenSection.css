@@ -1,0 +1,87 @@
+.allseven-track {
+  position: relative;
+  width: 100%;
+  height: 240vh;
+}
+
+.allseven-sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.allseven-pane {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.allseven-labels {
+  position: relative;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 0 clamp(16px, 4vw, 80px);
+  margin-bottom: clamp(16px, 4vh, 42px);
+  gap: 6px;
+}
+
+.allseven-car-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-size: clamp(0.88rem, 1.8vw, 1.55rem);
+  font-variation-settings: "wdth" 125;
+  font-weight: 800;
+  transition: color 240ms ease, transform 200ms var(--ease-bayline);
+}
+
+.allseven-car-btn:hover {
+  transform: translateY(-2px);
+}
+
+.allseven-bottom {
+  position: relative;
+  z-index: 10;
+  padding: 0 var(--safe-x) calc(24px + var(--safe-bottom));
+}
+
+.allseven-track[data-ground='light'] .allseven-car-btn,
+.allseven-track[data-ground='light'] .allseven-bottom {
+  background-color: var(--paper);
+}
+
+.allseven-title {
+  font-size: clamp(3.6rem, 15.5vw, 15.5rem);
+  line-height: 0.84;
+  letter-spacing: -0.04em;
+  transition: color 240ms ease;
+}
+
+.allseven-caption {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  transition: color 240ms ease;
+}
+
+@media (max-width: 859px) {
+  .allseven-track {
+    height: 190vh;
+  }
+  .allseven-labels {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .allseven-car-btn {
+    border: 1px solid currentColor;
+    border-color: rgba(128, 138, 154, 0.35);
+    padding: 0 12px;
+  }
+}

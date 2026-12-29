@@ -1,0 +1,125 @@
+.finale-section {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  background: transparent;
+  color: var(--text);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.finale-canvas-pane {
+  position: absolute;
+  inset: 0;
+  cursor: crosshair;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+.finale-hint {
+  position: absolute;
+  top: calc(82px + var(--safe-top));
+  left: var(--safe-x);
+  z-index: 10;
+  font-size: 0.82rem;
+  color: rgba(243, 245, 247, 0.7);
+  pointer-events: none;
+}
+
+.finale-footer {
+  position: relative;
+  z-index: 10;
+  padding: 20px var(--safe-x) calc(28px + var(--safe-bottom));
+  background: linear-gradient(180deg, rgba(9, 11, 16, 0) 0%, rgba(9, 11, 16, 0.94) 38%, #090b10 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.finale-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.finale-count {
+  font-size: clamp(1.8rem, 3.2vw, 2.7rem);
+  color: var(--text);
+}
+
+.finale-btns {
+  display: inline-flex;
+  gap: 10px;
+}
+
+.finale-bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 380px);
+  gap: 28px;
+  align-items: end;
+}
+
+.finale-picker-lbl {
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: rgba(243, 245, 247, 0.84);
+  margin-bottom: 10px;
+}
+
+.finale-picker-row {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(70px, 1fr));
+  gap: 12px;
+}
+
+.finale-car-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding-top: 8px;
+  border-top: 2px solid rgba(243, 245, 247, 0.16);
+  min-height: 54px;
+  transition: border-color 180ms ease;
+}
+
+.finale-car-btn.is-active {
+  border-top-color: #a6d608;
+}
+
+.finale-car-model {
+  font-size: 0.96rem;
+  font-weight: 750;
+  color: var(--text);
+}
+
+.finale-car-credit {
+  font-size: 0.68rem;
+  color: rgba(243, 245, 247, 0.76);
+  margin-top: 2px;
+}
+
+.finale-disclaimer {
+  font-size: 0.72rem;
+  line-height: 1.48;
+  color: rgba(243, 245, 247, 0.78);
+}
+
+@media (max-width: 980px) {
+  .finale-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+  .finale-picker-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .finale-picker-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

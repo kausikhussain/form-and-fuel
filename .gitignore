@@ -1,0 +1,35 @@
+# Dependencies & package managers
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build & static export outputs
+.next/
+out/
+dist/
+build/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Vercel local state & secrets
+.vercel/
+.env
+.env*.local
+.env.development
+.env.production
+
+# Raw unoptimized source 3D archives (173 MB offline input; runtime GLBs live in public/models/)
+Cars/
+
+# Local Playwright QA & visual regression PNG captures (23.8 MB)
+docs/screenshots/
+
+# Logs, caches & temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+playwright-report/
+test-results/

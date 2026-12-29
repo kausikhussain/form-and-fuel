@@ -1,0 +1,63 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background: var(--night);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  transition: clip-path 620ms var(--ease-bayline), opacity 420ms ease;
+  clip-path: inset(0 0 0 0);
+}
+
+.preloader.is-folding {
+  clip-path: inset(0 0 100% 0);
+  pointer-events: none;
+}
+
+.preloader.is-reduced-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preloader-canvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.preloader-skip {
+  position: fixed;
+  right: clamp(18px, 3vw, 40px);
+  bottom: calc(24px + var(--safe-bottom));
+  z-index: 910;
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(243, 245, 247, 0.78);
+  border: 1px solid rgba(243, 245, 247, 0.24);
+  background: rgba(5, 7, 10, 0.6);
+  transition: border-color 180ms ease, color 180ms ease;
+}
+
+.preloader-skip:hover {
+  color: var(--text);
+  border-color: rgba(243, 245, 247, 0.65);
+}
+
+.preloader-status {
+  position: fixed;
+  left: clamp(18px, 3vw, 40px);
+  bottom: calc(34px + var(--safe-bottom));
+  z-index: 910;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(243, 245, 247, 0.62);
+}

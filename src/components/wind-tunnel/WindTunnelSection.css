@@ -1,0 +1,167 @@
+.tunnel-section {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  background: transparent;
+  color: var(--text);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tunnel-canvas-pane {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+.tunnel-big-figure {
+  position: absolute;
+  top: clamp(72px, 11vh, 120px);
+  left: 50%;
+  transform: translateX(-42%);
+  z-index: 5;
+  font-size: clamp(5rem, 22vw, 22rem);
+  font-variation-settings: "wdth" 125;
+  font-weight: 800;
+  line-height: 0.82;
+  color: #4f6ea0;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.tunnel-footer {
+  position: relative;
+  z-index: 10;
+  margin-top: auto;
+  padding: 24px var(--safe-x) calc(28px + var(--safe-bottom));
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  pointer-events: none;
+}
+
+.tunnel-info {
+  max-width: 440px;
+}
+
+.tunnel-aero-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(243, 245, 247, 0.88);
+  margin-bottom: 6px;
+}
+
+.tunnel-car-name {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  line-height: 0.96;
+  color: var(--text);
+}
+
+.tunnel-caption {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: rgba(243, 245, 247, 0.72);
+}
+
+.tunnel-disclaimer {
+  margin-top: 10px;
+  font-size: 0.72rem;
+  color: rgba(168, 190, 224, 0.68);
+}
+
+.tunnel-controls {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  pointer-events: auto;
+}
+
+.pressure-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 170px;
+}
+
+.pressure-gradient {
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(90deg, #166ef0 0%, #dce4f0 50%, #e62b22 100%);
+}
+
+.pressure-legend-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: rgba(243, 245, 247, 0.78);
+}
+
+.tunnel-pressure-btn {
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  border: 1px solid rgba(243, 245, 247, 0.55);
+  color: var(--text);
+  background: rgba(6, 12, 24, 0.65);
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.tunnel-pressure-btn.is-active {
+  background: var(--text);
+  color: var(--ink);
+  border-color: var(--text);
+}
+
+.tunnel-roster {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tunnel-car-btn {
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: rgba(243, 245, 247, 0.78);
+  position: relative;
+  transition: color 180ms ease;
+}
+
+.tunnel-car-btn.is-active {
+  color: var(--text);
+}
+
+.tunnel-car-btn.is-active::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 8px;
+  height: 2px;
+  background: var(--text);
+}
+
+@media (max-width: 859px) {
+  .tunnel-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .tunnel-controls {
+    justify-content: flex-start;
+  }
+  .tunnel-big-figure {
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(4.2rem, 26vw, 8rem);
+  }
+}

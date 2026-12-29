@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-29T18:56:52.411Z",
+  "installedCount": 7,
+  "installed": {
+    "911": {
+      "full": "/models/porsche-911-carrera-s-cabriolet-992.glb",
+      "light": "/models/porsche-911-carrera-s-cabriolet-992-light.glb",
+      "far": "/models/porsche-911-carrera-s-cabriolet-992-far.glb",
+      "bytes": 2483504
+    },
+    "sf90": {
+      "full": "/models/ferrari-sf90-stradale.glb",
+      "light": "/models/ferrari-sf90-stradale-light.glb",
+      "far": "/models/ferrari-sf90-stradale-far.glb",
+      "bytes": 1666812
+    },
+    "revuelto": {
+      "full": "/models/lamborghini-revuelto.glb",
+      "light": "/models/lamborghini-revuelto-light.glb",
+      "far": "/models/lamborghini-revuelto-far.glb",
+      "bytes": 3271444
+    },
+    "i8": {
+      "full": "/models/bmw-i8-coupe.glb",
+      "light": "/models/bmw-i8-coupe-light.glb",
+      "far": "/models/bmw-i8-coupe-far.glb",
+      "bytes": 131784
+    },
+    "m2": {
+      "full": "/models/bmw-m2-g87.glb",
+      "light": "/models/bmw-m2-g87-light.glb",
+      "far": "/models/bmw-m2-g87-far.glb",
+      "bytes": 2368920
+    },
+    "gt2": {
+      "full": "/models/maserati-mc20.glb",
+      "light": "/models/maserati-mc20-light.glb",
+      "far": "/models/maserati-mc20-far.glb",
+      "bytes": 2182284
+    },
+    "chiron": {
+      "full": "/models/bugatti-chiron-sport.glb",
+      "light": "/models/bugatti-chiron-sport-light.glb",
+      "far": "/models/bugatti-chiron-sport-far.glb",
+      "bytes": 2249532
+    }
+  }
+}

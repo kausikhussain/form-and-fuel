@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-12-29T18:57:19.032Z",
+  "url": "http://127.0.0.1:55833",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "viewports": {
+    "1920x1080": {
+      "horizontalOverflowPx": 0
+    },
+    "1536x864": {
+      "horizontalOverflowPx": 0
+    },
+    "1440x900": {
+      "horizontalOverflowPx": 0
+    },
+    "1366x768": {
+      "horizontalOverflowPx": 0
+    },
+    "1280x720": {
+      "horizontalOverflowPx": 0
+    },
+    "1024x768": {
+      "horizontalOverflowPx": 0
+    },
+    "844x390": {
+      "horizontalOverflowPx": 0
+    },
+    "834x1194": {
+      "horizontalOverflowPx": 0
+    },
+    "768x1024": {
+      "horizontalOverflowPx": 0
+    },
+    "390x844": {
+      "horizontalOverflowPx": 0
+    },
+    "375x812": {
+      "horizontalOverflowPx": 0
+    },
+    "320x568": {
+      "horizontalOverflowPx": 0
+    }
+  },
+  "sectionPerf": {
+    "hero": {
+      "quality": "high",
+      "dpr": 1,
+      "avgMs": 22.13,
+      "p95Ms": 34.9,
+      "drawCalls": 546,
+      "triangles": 431807,
+      "panesBuilt": [
+        "showroom"
+      ],
+      "panesVisible": [
+        "showroom"
+      ],
+      "assetQueue": {
+        "activeCount": 0,
+        "queuedCount": 0,
+        "completedCount": 7,
+        "deduplicatedHits": 0
+      }
+    },
+    "hall": {
+      "quality": "high",
+      "dpr": 1,
+      "avgMs": 23.89,
+      "p95Ms": 41.9,
+      "drawCalls": 466,
+      "triangles": 491133,
+      "panesBuilt": [
+        "showroom"
+      ],
+      "panesVisible": [
+        "showroom"
+      ],
+      "assetQueue": {
+        "activeCount": 1,
+        "queuedCount": 0,
+        "completedCount": 9,
+        "deduplicatedHits": 0
+      }
+    },
+    "race": {
+      "quality": "high",
+      "dpr": 1,
+      "avgMs": 15.22,
+      "p95Ms": 21,
+      "drawCalls": 420,
+      "triangles": 784452,
+      "panesBuilt": [
+        "showroom",
+        "race",
+        "wind-tunnel"
+      ],
+      "panesVisible": [
+        "race"
+      ],
+      "assetQueue": {
+        "activeCount": 0,
+        "queuedCount": 0,
+        "completedCount": 19,
+        "deduplicatedHits": 0
+      }
+    },
+    "windTunnel": {
+      "quality": "high",
+      "dpr": 1,
+      "avgMs": 17.07,
+      "p95Ms": 27.5,
+      "drawCalls": 71,
+      "triangles": 604896,
+      "panesBuilt": [
+        "showroom",
+        "race",
+        "wind-tunnel"
+      ],
+      "panesVisible": [
+        "wind-tunnel"
+      ],
+      "assetQueue": {
+        "activeCount": 0,
+        "queuedCount": 0,
+        "completedCount": 19,
+        "deduplicatedHits": 0
+      }
+    },
+    "finale": {
+      "quality": "high",
+      "dpr": 1,
+      "avgMs": 14.93,
+      "p95Ms": 20.9,
+      "drawCalls": 102,
+      "triangles": 107013,
+      "panesBuilt": [
+        "showroom",
+        "race",
+        "wind-tunnel",
+        "all-seven",
+        "book",
+        "the-end"
+      ],
+      "panesVisible": [
+        "the-end"
+      ],
+      "assetQueue": {
+        "activeCount": 0,
+        "queuedCount": 0,
+        "completedCount": 21,
+        "deduplicatedHits": 0
+      }
+    }
+  },
+  "interactions": {
+    "inspectorControlsOk": true,
+    "nextCarVisible_1366x768": {
+      "ok": true,
+      "box": {
+        "x": 1201.5,
+        "y": 708,
+        "width": 138.5,
+        "height": 44
+      }
+    },
+    "nextCarVisible_1280x720": {
+      "ok": true,
+      "box": {
+        "x": 1115.5,
+        "y": 660,
+        "width": 138.5,
+        "height": 44
+      }
+    },
+    "filmsChecks": {
+      "initialRpm": "3,000",
+      "scrolledRpm": "3,329",
+      "largeModalVisible": true
+    },
+    "passIssued": true,
+    "finaleDownBeforeReset": "1 of 7 down",
+    "finaleResetText": "0 of 7 down",
+    "mobileMenuOpened": true,
+    "reducedMotionStartedInside": true,
+    "noWebglFallbackVisible": true
+  },
+  "axeSerious": [],
+  "axeTotal": 0
+}
